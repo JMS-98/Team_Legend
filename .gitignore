@@ -1,0 +1,33 @@
+# AI Models & Checkpoints
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pkl
+models/
+
+# Datasets
+data/
+raw_data/
+processed_data/
+*.zip
+*.tar.gz
+
+# Python & Environment
+venv/
+.env/
+__pycache__/
+*.pyc
+
+# Logs & Jupyter
+wandb/
+.ipynb_checkpoints/
+logs/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+*.png
+
